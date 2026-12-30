@@ -5,7 +5,14 @@ app = FastAPI()
 
 #order of rules matters
 RULES = [
-    ("refunds", ["refund","money back"]),
+    ("refunds",["refund","money back"]),
+    ("cards",["card","lost","blocked","new card"]),
+    ("cash",["cash","cash machines","taking out cash"]),
+    ("payments",["payment","paying in shop","bills","charges"]),
+    ("transfers",["tranfer","sending money to someone"]),
+    ("top-ups", ["add","adding money to your account"]),
+    ("account",["account","logging in","personal details"]),
+    ("other",["anything unclear","anything else"]),
     #rules to be added here
 ]
 
